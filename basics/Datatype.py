@@ -32,7 +32,7 @@ print(Decimal("0.1") + Decimal("0.2"));
     String	              str	                Immutable, like Java
 
 """
-item = [];
+item = []
 
 if not item:                     # Pythonic. Not: if len(items) == 0
     print("empty"); 
