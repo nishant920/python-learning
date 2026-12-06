@@ -39,5 +39,5 @@ item = input("Item Name: ")
 price = Decimal(input("Unit Price: "))
 quantity = int(input("Quantity: "))
 
-total = (price*quantity).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP);
-print(f"{item:<1} x{quantity:<5} @ {price:>6.2f}  = {total:>8.2f}");
+total = (price*quantity).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+print(f"{item:<1} x{quantity:<5} @ {price:>6.2f}  = {total:>8.2f}")
